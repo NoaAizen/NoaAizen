@@ -16,8 +16,8 @@ I enjoy system-level programming, technical problem solving, and working with so
 
 ### [VailSight](https://github.com/NoaAizen/VailSight)
 
-A team-developed multi-sensor perception and navigation system combining radar, IMU, thermal and visible camera data for real-time sensing, sensor fusion, multi-sensor tracking and navigation, running across OpenMV N6 and NVIDIA Jetson components.
-My work focused on radar and IMU integration, radar calibration, sensor synchronization and timestamp handling, and pose initialization for the navigation flow.
+A team-developed multi-sensor perception and navigation system combining radar, IMU, thermal and visible camera data for sensor fusion, tracking and navigation, running across OpenMV N6 and NVIDIA Jetson components.
+My work focused on radar, IMU and thermal integration on the Jetson, shared-clock sync and timestamp handling, and a sensor API for teammates. I also ran the radar-to-camera calibration session (tools built by a teammate) and worked on pose initialization for the navigation flow.
 
 ### [Linux Shell in C++](https://github.com/NoaAizen/cpp-linux-shell)
 
