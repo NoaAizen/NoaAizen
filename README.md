@@ -1,46 +1,25 @@
-# Hi, I'm Noa
+## Hi, I'm Noa Aizen 👋
 
-B.Sc. in Computer Science with hands-on experience in software development and cybersecurity, currently focusing on Embedded, Real-Time and Linux systems.
+Software developer with a Computer Science B.Sc. and an M.Sc. in progress. I work in C++, C and Python, mostly on sensors, real-time systems and Linux.
 
-I enjoy system-level programming, technical problem solving, and working with software that interacts with hardware and real-world data.
+🏆 My team's project ValiSight was one of 3 winners out of 64 teams in the **MAFAT B.U.I.L.D** competition (2026).
 
-## Technical Focus
+### Featured projects
 
-- **C / C++**: system-level and low-level programming
-- **Python**: sensor data processing, tooling and integration
-- **Linux**: processes, system calls and kernel modules
-- **Embedded Systems**: microcontrollers, sensors and hardware interfaces
-- **Real-Time Systems**: scheduling, synchronization and timing
+| Project | What it is | Tech |
+|---|---|---|
+| [ValiSight-Sensors](https://github.com/NoaAizen/ValiSight-Sensors) | My part of ValiSight: a USB sensor bridge with a binary protocol (seq, timestamp, CRC), clock sync, a sensor API, an mmWave radar parser, a 94-test suite, and radar-camera calibration results | Python, C, Jetson, OpenMV N6, TI IWR1843 |
+| [real-time-scheduling-system](https://github.com/NoaAizen/real-time-scheduling-system) | EDF and Rate Monotonic scheduling, mutexes and priority inheritance in a real-time kernel | C++ |
+| [cpp-linux-shell](https://github.com/NoaAizen/cpp-linux-shell) | A Unix-style shell with pipelines, I/O redirection and background jobs | C++17, Linux |
+| [Java-Ray-Tracer](https://github.com/NoaAizen/Java-Ray-Tracer) | A 3D ray tracer built from scratch, with multithreaded rendering and 53 unit tests | Java |
+| [linux-netfilter-lab](https://github.com/NoaAizen/linux-netfilter-lab) | Linux kernel modules, including a per-source-IP rate limiter | C |
 
-## Selected Projects
+### Skills
 
-### [VailSight](https://github.com/NoaAizen/VailSight)
+**Languages:** C++, C, Python, Java, C#, JavaScript
+**Areas:** sensor integration and calibration, real-time systems, Linux and kernel modules, multithreading, serial protocols
+**Tools:** Git, GDB, pytest, Linux, NVIDIA Jetson
 
-A team-developed multi-sensor perception and navigation system combining radar, IMU, thermal and visible camera data for sensor fusion, tracking and navigation, running across OpenMV N6 and NVIDIA Jetson components.
-My work focused on radar, IMU and thermal integration on the Jetson, shared-clock sync and timestamp handling, and a sensor API for teammates. I also ran the radar-to-camera calibration session (tools built by a teammate) and worked on pose initialization for the navigation flow.
+### Contact
 
-### [Linux Shell in C++](https://github.com/NoaAizen/cpp-linux-shell)
-
-A Unix-style shell built on Linux system calls: process creation with `fork()` and `execv()`, pipelines with `pipe()` and `dup2()`, input/output redirection, PATH lookup, background jobs and command history.
-
-### [Real-Time Scheduling System](https://github.com/NoaAizen/real-time-scheduling-system)
-
-EDF and RMS scheduling, periodic tasks with deadline handling, mutex synchronization, priority-inversion scenarios and priority inheritance, implemented on top of the SMARTS77 real-time framework in C++.
-
-### [Drone Delivery Management System](https://github.com/NoaAizen/drone-delivery-management-wpf)
-
-A C# / WPF application with a layered PL/BL/DAL architecture, XML persistence, battery and distance calculations, and a background drone delivery simulator.
-
-### [Linux Netfilter Lab](https://github.com/NoaAizen/linux-netfilter-lab)
-
-Linux kernel modules in C, progressing from a basic loadable module to Netfilter hooks for IPv4 packet inspection and a per-source-IP rate limiter using a kernel hash table and `jiffies`-based time windows. Developed with a partner.
-
-### [Java Ray Tracer](https://github.com/NoaAizen/Java-Ray-Tracer)
-
-A Java 3D ray tracer implementing geometry intersections, Phong lighting, reflection and refraction, soft shadows, adaptive supersampling and multithreaded rendering, with JUnit tests. Developed collaboratively with Noga Jacobs.
-
-## Technologies
-
-**Languages:** C, C++, C#, Python, Java, SQL
-
-**Systems and tools:** Linux, Git, CMake, WPF, Arduino
+📫 [LinkedIn](https://www.linkedin.com/in/noa-aizen/) · Open to full-time roles in algorithms and software development
