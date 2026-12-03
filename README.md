@@ -14,7 +14,7 @@ I enjoy system-level programming, technical problem solving, and working with so
 
 ## Selected Projects
 
-### [ValiSight](https://github.com/NoaAizen/ValiSight-Sensors)
+### [ValiSight](https://github.com/NoaAizen/VailSight/tree/noa-sensors)
 
 A team-developed multi-sensor perception and navigation system combining radar, IMU, thermal and visible camera data for sensor fusion, tracking and navigation, running across OpenMV N6 and NVIDIA Jetson components.
 My work focused on radar, IMU and thermal integration on the Jetson, shared-clock sync and timestamp handling, and a sensor API for teammates. I also ran the radar-to-camera calibration session (tools built by a teammate).
